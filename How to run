@@ -1,0 +1,18 @@
+## How to run
+
+1. Open the public Kaggle notebook: https://www.kaggle.com/code/navyadeepika17/hydraullic-valve-fault-recognition
+2. Click **Copy & Edit** to make your own copy.
+3. In the right-hand panel, check that the UCI hydraulic dataset is attached under **Input**.
+4. Turn on **Internet** in the notebook settings. It is needed to download the ImageNet weights for ResNet18.
+5. Click **Run All**. The full run takes about 14 minutes on CPU.
+6. When it finishes, the outputs are in `/kaggle/working/outputs/`:
+   - `outputs/results/all_runs.csv` (all 15 runs)
+   - `outputs/results/comparison_table.csv` (mean and SD per model)
+   - `outputs/figures/` (confusion matrices, curves, ROC curves, model comparison, recall vs channels, sensor importance)
+
+### Dataset
+UCI Condition Monitoring of Hydraulic Systems (Helwig, Pignanelli and Schutze, 2015), licensed CC BY 4.0.
+https://archive.ics.uci.edu/dataset/447/condition+monitoring+of+hydraulic+systems
+
+### Requirements
+Python 3.10+, numpy, pandas, matplotlib, scikit-learn, torch, torchvision. All are already installed on Kaggle.
