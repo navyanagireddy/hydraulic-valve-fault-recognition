@@ -1,18 +1,19 @@
 # Hydraulic Valve Fault Recognition with Fewer Sensors
 
-Pattern Recognition, Phase II. 
-Navya Deepika Nagireddy and Anil Kumar Pallinkonda
-project 13
+Pattern Recognition, Phase II. Group 13: Navya Deepika Nagireddy and Anil Kumar Pallinkonda.
 
 ## Overview
 This project classifies the condition of a hydraulic valve (100%, 90%, 80% and 73% switching behaviour) from multi-sensor time series. The main question is how much performance is lost when sensors are removed. We compare temporal CNNs that use different sensor subsets with an ImageNet-pretrained ResNet18 (transfer learning).
 
-## Kaggle 
-https://www.kaggle.com/code/navyadeepika17/hydraullic-valve-fault-recognition
+## Links
+- Kaggle notebook: https://www.kaggle.com/code/navyadeepika17/hydraullic-valve-fault-recognition
 
 ## Dataset
 UCI Condition Monitoring of Hydraulic Systems (Helwig, Pignanelli & Schütze, 2015), CC BY 4.0.
-- Link: https://www.kaggle.com/datasets/jjacostupa/condition-monitoring-of-hydraulic-systems
+- Original source: https://archive.ics.uci.edu/dataset/447/condition+monitoring+of+hydraulic+systems
+- Kaggle copy used in the notebook: https://www.kaggle.com/datasets/jjacostupa/condition-monitoring-of-hydraulic-systems
+- 2,205 cycles of 60 seconds, 17 sensor channels, 4 valve classes.
+- The data is not included in this repository.
 
 ## Method
 - All channels are averaged down to 60 time steps per cycle, then standardised using training-set statistics.
