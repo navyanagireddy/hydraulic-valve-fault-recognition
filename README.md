@@ -7,6 +7,7 @@ This project classifies the condition of a hydraulic valve (100%, 90%, 80% and 7
 
 ## Links
 - Kaggle notebook: https://www.kaggle.com/code/navyadeepika17/hydraullic-valve-fault-recognition
+- Zenodo Doi - https://zenodo.org/records/25434245
 
 ## Dataset
 UCI Condition Monitoring of Hydraulic Systems (Helwig, Pignanelli & Schütze, 2015), CC BY 4.0.
